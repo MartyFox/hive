@@ -3,18 +3,18 @@
   "repository": "MartyFox/hive",
   "branch": "main",
   "sourceSha": "95195c00888bedc40bdd0e4416c6ff7e937e3b04",
-  "runId": 44576947092,
+  "runId": 45220685111,
   "runAttempt": 1,
   "scanResult": "success",
   "scanOutcome": "completed",
-  "publishedAt": "2026-11-19T17:27:00.031Z",
+  "publishedAt": "2026-11-23T16:50:27.975Z",
   "summary": {
-    "scannedAt": "2026-11-19T17:25:26.301Z",
+    "scannedAt": "2026-11-23T16:49:01.601Z",
     "counts": {
       "vulnerabilities": {
         "CRITICAL": 2,
-        "HIGH": 32,
-        "MEDIUM": 52,
+        "HIGH": 31,
+        "MEDIUM": 53,
         "LOW": 4,
         "UNKNOWN": 0
       },
@@ -34,7 +34,7 @@
       }
     },
     "detectedTargets": 6,
-    "blockingCount": 35,
+    "blockingCount": 34,
     "scanners": [
       "vuln",
       "secret",
