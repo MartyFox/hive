@@ -3,13 +3,13 @@
   "repository": "MartyFox/hive",
   "branch": "main",
   "sourceSha": "95195c00888bedc40bdd0e4416c6ff7e937e3b04",
-  "runId": 45220685111,
+  "runId": 46476669950,
   "runAttempt": 1,
   "scanResult": "success",
   "scanOutcome": "completed",
-  "publishedAt": "2026-11-23T16:50:27.975Z",
+  "publishedAt": "2026-11-30T17:46:20.161Z",
   "summary": {
-    "scannedAt": "2026-11-23T16:49:01.601Z",
+    "scannedAt": "2026-11-30T17:44:56.301Z",
     "counts": {
       "vulnerabilities": {
         "CRITICAL": 2,
